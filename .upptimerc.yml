@@ -1,31 +1,62 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+owner: Markwork51020
+repo: happyseller-status
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: HappySeller · Кабинет
+    url: https://app.happyseller.pro
+    expectedStatusCodes:
+      - 200
+  - name: HappySeller · API
+    url: https://app.happyseller.pro/api/health
+    expectedStatusCodes:
+      - 200
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  cname: status.happyseller.pro
+  name: HappySeller · Статус
+  introTitle: "**HappySeller** — независимый мониторинг доступности"
+  introMessage: "Автоматическая проверка работы кабинета и API каждые 5 минут через GitHub Actions. История доступности и времени ответа хранится открыто."
   navbar:
-    - title: Status
+    - title: Статус
       href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
-
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
+    - title: Кабинет
+      href: https://app.happyseller.pro
+    - title: Безопасность (Mozilla A+)
+      href: https://developer.mozilla.org/en-US/observatory/analyze?host=app.happyseller.pro
+  theme: light
+  i18n:
+    activeIncidents: Текущие инциденты
+    allSystemsOperational: Все системы работают штатно
+    incidentReport: "Инцидент #$NUMBER →"
+    activeIncidentSummary: Открыт $DATE · сообщений: $POSTS
+    incidentTitle: "Детали инцидента #$NUMBER"
+    incidentDetails: Детали инцидента
+    incidentFixedDuration: Исправлено за $DURATION
+    incidentOngoingDuration: Начался $DURATION назад
+    incidentHistory: История инцидентов
+    pastIncidents: Прошлые инциденты
+    pastIncidentsResolved: Решено за $MINUTES мин · сообщений: $POSTS
+    liveStatus: Живой статус
+    overallUptime: "Доступность: $UPTIME"
+    overallUptimeTitle: Общая доступность
+    averageResponseTime: "Средний отклик: $TIME мс"
+    averageResponseTimeTitle: Среднее время ответа
+    sevendayResponseTime: Время ответа за 7 дней
+    responseTimeMs: "$TIME мс"
+    up: Работает
+    down: Недоступен
+    degraded: Замедлен
+    uptime: Доступность
+    uptimeDay: 24 часа
+    uptimeWeek: 7 дней
+    uptimeMonth: 30 дней
+    uptimeYear: 1 год
+    responseTime: Время ответа
+    responseTimeDay: 24 часа
+    responseTimeWeek: 7 дней
+    responseTimeMonth: 30 дней
+    responseTimeYear: 1 год
+    url: Адрес
+    status: Статус
+    history: История
+    footer: "Независимый мониторинг HappySeller · app.happyseller.pro"
