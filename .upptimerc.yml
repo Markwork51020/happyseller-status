@@ -2,61 +2,61 @@ owner: Markwork51020
 repo: happyseller-status
 
 sites:
-  - name: HappySeller · Кабинет
+  - name: "HappySeller · Кабинет"
     url: https://app.happyseller.pro
     expectedStatusCodes:
       - 200
-  - name: HappySeller · API
+  - name: "HappySeller · API"
     url: https://app.happyseller.pro/api/health
     expectedStatusCodes:
       - 200
 
 status-website:
   cname: status.happyseller.pro
-  name: HappySeller · Статус
+  name: "HappySeller · Статус"
   introTitle: "**HappySeller** — независимый мониторинг доступности"
   introMessage: "Автоматическая проверка работы кабинета и API каждые 5 минут через GitHub Actions. История доступности и времени ответа хранится открыто."
   navbar:
-    - title: Статус
+    - title: "Статус"
       href: /
-    - title: Кабинет
+    - title: "Кабинет"
       href: https://app.happyseller.pro
-    - title: Безопасность (Mozilla A+)
+    - title: "Безопасность (Mozilla A+)"
       href: https://developer.mozilla.org/en-US/observatory/analyze?host=app.happyseller.pro
   theme: light
   i18n:
-    activeIncidents: Текущие инциденты
-    allSystemsOperational: Все системы работают штатно
+    activeIncidents: "Текущие инциденты"
+    allSystemsOperational: "Все системы работают штатно"
     incidentReport: "Инцидент #$NUMBER →"
-    activeIncidentSummary: Открыт $DATE · сообщений: $POSTS
+    activeIncidentSummary: "Открыт $DATE · сообщений: $POSTS"
     incidentTitle: "Детали инцидента #$NUMBER"
-    incidentDetails: Детали инцидента
-    incidentFixedDuration: Исправлено за $DURATION
-    incidentOngoingDuration: Начался $DURATION назад
-    incidentHistory: История инцидентов
-    pastIncidents: Прошлые инциденты
-    pastIncidentsResolved: Решено за $MINUTES мин · сообщений: $POSTS
-    liveStatus: Живой статус
+    incidentDetails: "Детали инцидента"
+    incidentFixedDuration: "Исправлено за $DURATION"
+    incidentOngoingDuration: "Начался $DURATION назад"
+    incidentHistory: "История инцидентов"
+    pastIncidents: "Прошлые инциденты"
+    pastIncidentsResolved: "Решено за $MINUTES мин · сообщений: $POSTS"
+    liveStatus: "Живой статус"
     overallUptime: "Доступность: $UPTIME"
-    overallUptimeTitle: Общая доступность
+    overallUptimeTitle: "Общая доступность"
     averageResponseTime: "Средний отклик: $TIME мс"
-    averageResponseTimeTitle: Среднее время ответа
-    sevendayResponseTime: Время ответа за 7 дней
+    averageResponseTimeTitle: "Среднее время ответа"
+    sevendayResponseTime: "Время ответа за 7 дней"
     responseTimeMs: "$TIME мс"
-    up: Работает
-    down: Недоступен
-    degraded: Замедлен
-    uptime: Доступность
-    uptimeDay: 24 часа
-    uptimeWeek: 7 дней
-    uptimeMonth: 30 дней
-    uptimeYear: 1 год
-    responseTime: Время ответа
-    responseTimeDay: 24 часа
-    responseTimeWeek: 7 дней
-    responseTimeMonth: 30 дней
-    responseTimeYear: 1 год
-    url: Адрес
-    status: Статус
-    history: История
+    up: "Работает"
+    down: "Недоступен"
+    degraded: "Замедлен"
+    uptime: "Доступность"
+    uptimeDay: "24 часа"
+    uptimeWeek: "7 дней"
+    uptimeMonth: "30 дней"
+    uptimeYear: "1 год"
+    responseTime: "Время ответа"
+    responseTimeDay: "24 часа"
+    responseTimeWeek: "7 дней"
+    responseTimeMonth: "30 дней"
+    responseTimeYear: "1 год"
+    url: "Адрес"
+    status: "Статус"
+    history: "История"
     footer: "Независимый мониторинг HappySeller · app.happyseller.pro"
